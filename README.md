@@ -224,4 +224,4 @@ Performance Comparison and Analysis
 
 ---
 
-**Disclaimer:** This project is intended for academic research and experimental evaluation. It is not a clinically validated diagnostic system and should not replace professional medical assessment.
+
